@@ -20,7 +20,7 @@
   <link rel="stylesheet" href="./assets/css/styles.css?v=25be57b982fd">
   <script src="./assets/js/site-config.js?v=aab604550b34" defer></script>
   <script src="./assets/js/research-data.js?v=ed649d7b0af3" defer></script>
-  <script src="./assets/js/main.js?v=ce2b9d5c2a4c" defer></script>
+  <script src="./assets/js/main.js?v=9514e41064b3" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -71,7 +71,16 @@
         <h2 class="section-title"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 5h26v22H3z"/><path class="icon-cutout" d="m13 10 10 6-10 6z"/></svg>Training Materials</h2>
         <p>Watch the original training videos used in the study. The general-purpose lesson covers all five generators; model-specific lessons focus on the corresponding artifact profiles. The study also included interactive practice questions with explanatory feedback.</p>
         <div id="training-tabs" class="training-tabs" role="tablist" aria-label="Training videos"></div>
-        <div id="training-panel" class="training-grid" role="tabpanel" aria-labelledby="lesson-general"><div class="video-shell"><video id="training-video" controls playsinline preload="none" poster="./assets/images/training-video-cover.svg" aria-label="General-purpose DFAT training video"><source src="./assets/videos/general.mp4" type="video/mp4">Your browser does not support embedded video. <a href="./assets/videos/general.mp4">Download the video.</a></video><p class="video-footer"><span>Original study material</span><a id="video-download" href="./assets/videos/general.mp4" download>Download video</a></p></div><div class="training-copy"><h3 id="lesson-title">General-purpose</h3><p id="lesson-description"></p></div></div>
+        <div id="training-panel" class="training-grid" role="tabpanel" aria-labelledby="lesson-general">
+          <div class="video-shell">
+            <video id="training-video" controls controlslist="nodownload" playsinline preload="none" poster="./assets/images/training-video-cover.svg" aria-label="General-purpose DFAT training video">
+              <source src="./assets/videos/general.mp4" type="video/mp4">
+              Your browser does not support embedded video.
+            </video>
+            <p class="video-footer">Original study material</p>
+          </div>
+          <div class="training-copy"><h3 id="lesson-title">General-purpose</h3><p id="lesson-description"></p></div>
+        </div>
       </div>
     </section>
     <section id="paper" class="section">

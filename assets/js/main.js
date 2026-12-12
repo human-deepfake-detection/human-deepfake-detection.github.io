@@ -139,7 +139,6 @@
     $$('#training-tabs button').forEach((button,i) => { button.setAttribute('aria-selected',String(i === index)); button.tabIndex = i === index ? 0 : -1; });
     $('#training-panel').setAttribute('aria-labelledby',`lesson-${lesson.id}`);
     $('#lesson-title').textContent = lesson.name; $('#lesson-description').textContent = lesson.description;
-    $('#video-download').href = `./assets/videos/${lesson.id}.mp4`;
     const video = $('#training-video'); video.setAttribute('aria-label',`${lesson.name} DFAT training video`);
     if (changeVideo) { video.pause(); video.querySelector('source').src = `./assets/videos/${lesson.id}.mp4`; video.load(); }
   }
